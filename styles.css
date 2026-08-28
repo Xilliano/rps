@@ -1,0 +1,38 @@
+html, body {
+  height: 100%;
+}
+
+body {
+    font-family: Roboto;
+    font-size: 48px;
+    background-color:rgb(46, 45, 45);
+    color:antiquewhite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    padding: 16px;
+}
+
+.choices {
+    display:flex;
+    gap: 32px;
+    padding: 16px;
+}
+
+button {
+    background-color:rgb(46, 45, 45);
+    font-size: 48px;
+    min-width: 80px;
+}
+
+.pc, .result {
+    text-align: center;
+}
+
+.result {
+    color:rgb(190, 62, 62);
+}
